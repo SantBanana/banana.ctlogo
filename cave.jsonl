@@ -19,3 +19,5 @@
 {"type":"file","p":"pwrinst2.7z","n":"pwrinst2","ext":".7z","parent":"","urls":[{"u":"https://archive.org/download/VintageArcade/Vintage%20Arcade/pwrinst2.7z","size_bytes":13028217}],"size_bytes":13028217}
 {"type":"file","p":"theroes.7z","n":"theroes","ext":".7z","parent":"","urls":[{"u":"https://archive.org/download/VintageArcade/Vintage%20Arcade/theroes.7z","size_bytes":16307015}],"size_bytes":16307015}
 {"type":"file","p":"uopoko.7z","n":"uopoko","ext":".7z","parent":"","urls":[{"u":"https://archive.org/download/VintageArcade/Vintage%20Arcade/uopoko.7z","size_bytes":3043287}],"size_bytes":3043287}
+{"type":"file","p":"progear.zip","n":"progear","ext":".zip","parent":"","urls":[{"u":"https://archive.org/download/retroarch-fbneo-arcade-complete-oct2026/FBNeo%20-%20Arcade%20Games%20Parent.zip/progear.zip","size_bytes":13800465}],"size_bytes":13800465}
+{"type":"file","p":"sailormn.zip","n":"sailormn","ext":".zip","parent":"","urls":[{"u":"https://archive.org/download/retroarch-fbneo-arcade-complete-oct2026/FBNeo%20-%20Arcade%20Games%20Parent.zip/sailormn.zip","size_bytes":14219151}],"size_bytes":14219151}
